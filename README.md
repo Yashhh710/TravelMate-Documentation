@@ -262,8 +262,7 @@ TravelMate-Documentation/
 
 Potential future improvements for the proposed TravelMate system include: <br/>
 
- <br/>
- 
+<br/>
 1. Real-time flight and hotel availability. <br/>
 2. Integration with airline and hotel APIs. <br/>
 3. Secure online payment gateway integration. <br/>
